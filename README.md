@@ -43,6 +43,7 @@ The challenge made this hard on purpose: rotation speed changed every hour betwe
 ## 🏗️ Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false}}%%
 flowchart LR
     T(["📼 TDMS file<br/>4 channels, 25.6 kHz, 1 min"]):::input --> TD["⏱️ Time domain<br/>RMS, kurtosis, crest"]:::rule
     T --> SP["🌈 Spectrum<br/>centroid, entropy, bands"]:::rule
