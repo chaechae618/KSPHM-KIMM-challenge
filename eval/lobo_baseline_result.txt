@@ -1,0 +1,9 @@
+Leave-one-bearing-out, challenge score (1 = perfect)
+features used: 496
+
+held out      life      life prior   random forest            both
+Train1       20.8h           0.707           0.433           0.549
+Train2       18.8h           0.843           0.639           0.753
+Train3       14.7h           0.135           0.277           0.164
+Train4       22.7h           0.518           0.313           0.400
+mean                         0.551           0.416           0.466

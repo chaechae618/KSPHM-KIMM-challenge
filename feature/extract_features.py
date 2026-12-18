@@ -31,7 +31,9 @@ warnings.filterwarnings("ignore")
 # 경로 설정
 # ============================================================
 
-BASE = r"C:\Users\leechaewon\Desktop\홍익대 자료\기데첼"
+# Folder holding Train1_Vibration ... Train4_Vibration and the operation CSVs.
+# Set KSPHM_DATA or run from that folder.
+BASE = os.environ.get("KSPHM_DATA", ".")
 
 TRAIN_FOLDERS = {
     "Train1": os.path.join(BASE, "Train1_Vibration", "Train1_Vibration"),

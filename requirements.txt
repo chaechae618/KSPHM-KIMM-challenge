@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+PyWavelets
+nptdms
+tqdm
+scikit-learn

@@ -1,0 +1,7 @@
+__pycache__/
+*.tdms
+*.zip
+# local secrets: never commit
+.env
+.env.*
+!.env.example
